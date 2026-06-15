@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# 生成的结果 (图片等)
+results/
+
+# 下载的数据 (太大,不上传)
+data/
+
+# 系统文件
+.DS_Store
+Thumbs.db
